@@ -1,0 +1,14 @@
+{
+  "name": "bunny-tiktok-downloader",
+  "version": "1.0.0",
+  "description": "A clean TikTok video downloader built by Dev Bunny 🐰",
+  "main": "index.html",
+  "scripts": {
+    "start": "lite-server"
+  },
+  "author": "Dev Bunny",
+  "license": "MIT",
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}
